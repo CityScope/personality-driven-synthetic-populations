@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # 🌐 Simulating Society: Leveraging Large Language Models as Citizen Agents to Study Urban Behavior
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
